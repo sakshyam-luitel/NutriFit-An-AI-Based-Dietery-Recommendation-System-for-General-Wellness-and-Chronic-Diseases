@@ -1,0 +1,121 @@
+id,name,category,description,calories_influence,fat_influence,sat_fat_influence,sodium_influence,carbs_influence,fiber_influence,sugar_influence,protein_influence
+1,Type 2 Diabetes,metabolic,Chronic condition affecting blood sugar regulation,0,-0.2,-0.3,-0.2,-0.5,0.8,-0.9,0.3
+2,Type 1 Diabetes,metabolic,Autoimmune condition requiring insulin management,0,-0.1,-0.2,-0.1,-0.4,0.7,-0.8,0.3
+3,Hypertension,cardiovascular,High blood pressure condition,0,-0.2,-0.4,-0.9,0,0.5,-0.3,0.2
+4,Heart Failure,cardiovascular,Condition where heart cannot pump blood effectively,-0.3,-0.5,-0.7,-0.9,-0.2,0.6,-0.4,0.3
+5,Coronary Artery Disease,cardiovascular,Narrowing of coronary arteries,-0.1,-0.5,-0.8,-0.6,-0.1,0.7,-0.3,0.3
+6,Arrhythmia,cardiovascular,Irregular heartbeat condition,0,-0.2,-0.3,-0.4,0,0.4,-0.2,0.2
+7,Atrial Fibrillation,cardiovascular,Irregular and rapid heart rate,0,-0.2,-0.4,-0.5,0,0.4,-0.2,0.2
+8,Peripheral Artery Disease,cardiovascular,Narrowing of peripheral arteries,0,-0.4,-0.6,-0.5,0,0.5,-0.2,0.3
+9,High Cholesterol,cardiovascular,Elevated blood cholesterol levels,0,-0.5,-0.9,-0.3,-0.1,0.8,-0.2,0.2
+10,Atherosclerosis,cardiovascular,Hardening and narrowing of arteries,0,-0.5,-0.8,-0.6,-0.1,0.7,-0.3,0.3
+11,Metabolic Syndrome,metabolic,Cluster of metabolic abnormalities,-0.2,-0.3,-0.5,-0.4,-0.4,0.7,-0.7,0.3
+12,Hypothyroidism,metabolic,Underactive thyroid gland,-0.2,-0.1,-0.2,0,-0.2,0.5,-0.3,0.3
+13,Hyperthyroidism,metabolic,Overactive thyroid gland,0.2,0.1,0,0,0.2,0.3,-0.1,0.4
+14,Obesity,metabolic,Excess body fat accumulation,-0.5,-0.4,-0.6,-0.3,-0.3,0.8,-0.6,0.4
+15,Prediabetes,metabolic,Blood sugar higher than normal but not diabetes,0,-0.2,-0.3,-0.2,-0.4,0.7,-0.8,0.3
+16,Celiac Disease,digestive,Autoimmune disorder triggered by gluten,0,0,0,0,-0.8,0.3,-0.2,0.2
+17,Crohns Disease,digestive,Inflammatory bowel disease,0,-0.2,-0.3,-0.2,-0.2,0.3,-0.3,0.4
+18,Ulcerative Colitis,digestive,Inflammatory bowel disease affecting colon,0,-0.2,-0.3,-0.2,-0.2,0.2,-0.3,0.4
+19,IBS,digestive,Irritable bowel syndrome,0,-0.1,-0.2,-0.2,-0.2,0.4,-0.3,0.2
+20,GERD,digestive,Gastroesophageal reflux disease,0,-0.3,-0.4,-0.2,-0.1,0.3,-0.2,0.2
+21,Gastritis,digestive,Inflammation of stomach lining,0,-0.2,-0.3,-0.2,-0.1,0.2,-0.2,0.2
+22,Peptic Ulcer,digestive,Sores in stomach or small intestine lining,0,-0.2,-0.3,-0.3,-0.1,0.2,-0.2,0.3
+23,Diverticulitis,digestive,Inflammation of intestinal pouches,0,-0.1,-0.2,-0.2,-0.1,0.6,-0.2,0.3
+24,Pancreatitis,digestive,Inflammation of the pancreas,-0.1,-0.6,-0.7,-0.2,-0.1,0.3,-0.4,0.4
+25,Gallstones,digestive,Hardened deposits in gallbladder,0,-0.5,-0.6,-0.2,-0.1,0.5,-0.2,0.2
+26,Gastroparesis,digestive,Delayed stomach emptying,0,-0.3,-0.4,-0.1,-0.2,0.2,-0.2,0.3
+27,Chronic Kidney Disease,renal,Progressive loss of kidney function,-0.2,-0.1,-0.2,-0.7,-0.1,0.2,-0.3,-0.6
+28,Kidney Stones,renal,Hard deposits in kidneys,0,-0.1,-0.2,-0.5,-0.1,0.3,-0.2,-0.3
+29,Nephrotic Syndrome,renal,Kidney disorder causing protein loss,-0.1,-0.2,-0.3,-0.6,-0.1,0.3,-0.3,-0.4
+30,Polycystic Kidney Disease,renal,Genetic disorder with kidney cysts,-0.1,-0.1,-0.2,-0.6,-0.1,0.3,-0.2,-0.3
+31,Acute Kidney Injury,renal,Sudden kidney damage,-0.2,-0.2,-0.3,-0.7,-0.2,0.2,-0.3,-0.5
+32,COPD,respiratory,Chronic obstructive pulmonary disease,0.2,-0.1,-0.2,-0.3,0.1,0.3,-0.2,0.5
+33,Asthma,respiratory,Chronic respiratory condition,0,-0.1,-0.2,-0.3,0,0.3,-0.2,0.2
+34,Cystic Fibrosis,respiratory,Genetic disorder affecting lungs,0.3,0.2,0,-0.2,0.2,0.2,-0.1,0.5
+35,Pulmonary Fibrosis,respiratory,Scarring of lung tissue,0.1,0,0,-0.2,0,0.3,-0.2,0.4
+36,Sleep Apnea,respiratory,Breathing interruption during sleep,-0.2,-0.2,-0.3,-0.2,-0.2,0.4,-0.3,0.3
+37,Fatty Liver Disease,hepatic,Fat accumulation in liver,-0.2,-0.4,-0.6,-0.3,-0.3,0.6,-0.6,0.3
+38,Cirrhosis,hepatic,Severe liver scarring,-0.2,-0.3,-0.5,-0.8,-0.2,0.4,-0.4,-0.3
+39,Hepatitis B,hepatic,Viral liver infection,0,-0.2,-0.3,-0.3,-0.1,0.4,-0.3,0.3
+40,Hepatitis C,hepatic,Viral liver infection,0,-0.2,-0.3,-0.3,-0.1,0.4,-0.3,0.3
+41,Hemochromatosis,hepatic,Iron overload disorder,0,-0.1,-0.2,-0.2,0,0.3,-0.2,0.2
+42,Epilepsy,neurological,Seizure disorder,0,0.3,0.1,0,-0.4,0.3,-0.5,0.3
+43,Parkinsons Disease,neurological,Progressive nervous system disorder,0,0,0,-0.2,0,0.4,-0.2,0.4
+44,Multiple Sclerosis,neurological,Autoimmune disease affecting nervous system,0,-0.1,-0.2,-0.2,0,0.4,-0.2,0.3
+45,Migraine,neurological,Severe recurring headaches,0,-0.1,-0.2,-0.3,-0.1,0.3,-0.3,0.2
+46,Alzheimers Disease,neurological,Progressive memory loss disorder,0,-0.2,-0.3,-0.3,0,0.5,-0.3,0.3
+47,Peripheral Neuropathy,neurological,Nerve damage in extremities,0,-0.1,-0.2,-0.2,-0.2,0.4,-0.4,0.3
+48,Rheumatoid Arthritis,autoimmune,Autoimmune joint inflammation,0,-0.2,-0.3,-0.3,0,0.5,-0.3,0.3
+49,Lupus,autoimmune,Systemic autoimmune disease,0,-0.2,-0.3,-0.4,0,0.4,-0.3,0.3
+50,Psoriasis,autoimmune,Autoimmune skin condition,0,-0.2,-0.3,-0.2,0,0.4,-0.3,0.3
+51,Sjogrens Syndrome,autoimmune,Autoimmune disorder affecting moisture glands,0,-0.1,-0.2,-0.2,0,0.4,-0.2,0.3
+52,Hashimotos Thyroiditis,autoimmune,Autoimmune thyroid disorder,-0.1,-0.1,-0.2,-0.2,-0.1,0.4,-0.3,0.3
+53,Graves Disease,autoimmune,Autoimmune hyperthyroidism,0.1,0,0,-0.2,0.1,0.3,-0.2,0.3
+54,Ankylosing Spondylitis,autoimmune,Inflammatory arthritis of spine,0,-0.1,-0.2,-0.2,0,0.4,-0.2,0.4
+55,Lactose Intolerance,allergy,Inability to digest lactose,0,0,0,0,0,0.2,-0.1,0.1
+56,Gluten Sensitivity,allergy,Non-celiac gluten sensitivity,0,0,0,0,-0.5,0.3,-0.2,0.2
+57,Nut Allergy,allergy,Allergic reaction to tree nuts or peanuts,0,0,0,0,0,0.2,0,0.1
+58,Shellfish Allergy,allergy,Allergic reaction to shellfish,0,0,0,0,0,0.2,0,0.1
+59,Egg Allergy,allergy,Allergic reaction to eggs,0,0,0,0,0,0.2,0,0.1
+60,Soy Allergy,allergy,Allergic reaction to soy products,0,0,0,0,0,0.2,0,0.1
+61,Wheat Allergy,allergy,Allergic reaction to wheat proteins,0,0,0,0,-0.5,0.3,-0.1,0.2
+62,Histamine Intolerance,allergy,Difficulty breaking down histamine,0,-0.1,-0.1,-0.2,-0.1,0.3,-0.2,0.1
+63,Gout,other,Uric acid crystal deposits in joints,0,-0.2,-0.3,-0.3,-0.1,0.4,-0.4,-0.4
+64,Osteoporosis,other,Weak and brittle bones,0,0,0,-0.2,0,0.3,-0.2,0.4
+65,Anemia,other,Low red blood cell count,0,0,0,0,0,0.3,-0.1,0.5
+66,Iron Deficiency,other,Insufficient iron levels,0,0,0,0,0,0.4,-0.1,0.4
+67,Vitamin D Deficiency,other,Insufficient vitamin D levels,0,0.1,0,0,0,0.2,-0.1,0.3
+68,Vitamin B12 Deficiency,other,Insufficient B12 levels,0,0,0,0,0,0.2,-0.1,0.4
+69,Fibromyalgia,other,Chronic widespread pain,0,-0.1,-0.2,-0.2,0,0.4,-0.3,0.3
+70,Chronic Fatigue Syndrome,other,Persistent unexplained fatigue,0,-0.1,-0.2,-0.2,0,0.4,-0.3,0.3
+71,Depression,mental_health,Persistent depressive disorder,0,-0.1,-0.2,-0.2,0,0.4,-0.3,0.3
+72,Anxiety Disorder,mental_health,Generalized anxiety condition,0,-0.1,-0.2,-0.2,0,0.3,-0.3,0.2
+73,Bipolar Disorder,mental_health,Mood disorder with manic episodes,0,-0.1,-0.2,-0.2,0,0.3,-0.3,0.3
+74,PTSD,mental_health,Post-traumatic stress disorder,0,-0.1,-0.2,-0.2,0,0.3,-0.3,0.3
+75,Eating Disorder Recovery,mental_health,Recovery from anorexia or bulimia,0.1,0.1,0,0,0.1,0.3,-0.1,0.4
+76,ADHD,mental_health,Attention deficit hyperactivity disorder,0,-0.1,-0.1,-0.2,-0.2,0.3,-0.4,0.3
+77,Schizophrenia,mental_health,Chronic mental disorder,0,-0.1,-0.2,-0.2,0,0.3,-0.3,0.3
+78,OCD,mental_health,Obsessive-compulsive disorder,0,-0.1,-0.2,-0.2,0,0.3,-0.3,0.2
+79,Insomnia,mental_health,Chronic sleep disorder,0,-0.1,-0.2,-0.2,-0.1,0.3,-0.3,0.2
+80,Seasonal Affective Disorder,mental_health,Depression related to seasons,0,-0.1,-0.2,-0.2,0,0.4,-0.3,0.3
+81,Breast Cancer,cancer,Malignant breast tumor,0,-0.2,-0.4,-0.2,0,0.5,-0.4,0.4
+82,Colon Cancer,cancer,Malignant colon tumor,0,-0.2,-0.3,-0.2,-0.1,0.7,-0.4,0.4
+83,Prostate Cancer,cancer,Malignant prostate tumor,0,-0.2,-0.4,-0.2,0,0.5,-0.3,0.4
+84,Lung Cancer,cancer,Malignant lung tumor,0.1,-0.1,-0.2,-0.2,0,0.4,-0.3,0.5
+85,Stomach Cancer,cancer,Malignant stomach tumor,0,-0.2,-0.3,-0.4,-0.1,0.4,-0.3,0.4
+86,Liver Cancer,cancer,Malignant liver tumor,-0.1,-0.3,-0.4,-0.5,-0.1,0.4,-0.4,0.3
+87,Pancreatic Cancer,cancer,Malignant pancreatic tumor,0.1,-0.3,-0.4,-0.2,0,0.3,-0.5,0.5
+88,Leukemia,cancer,Blood cancer,0.1,0,0,-0.2,0,0.3,-0.2,0.5
+89,Lymphoma,cancer,Lymphatic system cancer,0.1,0,0,-0.2,0,0.3,-0.2,0.5
+90,Thyroid Cancer,cancer,Malignant thyroid tumor,0,-0.1,-0.2,-0.3,0,0.3,-0.2,0.3
+91,Osteoarthritis,musculoskeletal,Degenerative joint disease,0,-0.2,-0.3,-0.2,0,0.4,-0.3,0.3
+92,Tendinitis,musculoskeletal,Tendon inflammation,0,-0.1,-0.2,-0.2,0,0.3,-0.2,0.3
+93,Carpal Tunnel Syndrome,musculoskeletal,Nerve compression in wrist,0,-0.1,-0.2,-0.2,0,0.3,-0.2,0.3
+94,Bursitis,musculoskeletal,Joint bursa inflammation,0,-0.1,-0.2,-0.2,0,0.3,-0.2,0.3
+95,Scoliosis,musculoskeletal,Abnormal spine curvature,0,0,0,-0.1,0,0.3,-0.1,0.4
+96,Herniated Disc,musculoskeletal,Spinal disc problem,0,-0.1,-0.2,-0.2,0,0.3,-0.2,0.3
+97,Stroke Recovery,cardiovascular,Post-stroke rehabilitation,-0.1,-0.3,-0.5,-0.6,-0.1,0.5,-0.3,0.4
+98,Deep Vein Thrombosis,cardiovascular,Blood clot in deep vein,0,-0.2,-0.4,-0.4,0,0.4,-0.2,0.3
+99,Varicose Veins,cardiovascular,Enlarged twisted veins,0,-0.2,-0.3,-0.3,0,0.4,-0.2,0.2
+100,Raynauds Disease,cardiovascular,Blood vessel disorder in extremities,0,-0.1,-0.2,-0.2,0,0.3,-0.2,0.3
+101,Eczema,dermatological,Inflammatory skin condition,0,-0.2,-0.3,-0.2,0,0.4,-0.3,0.3
+102,Rosacea,dermatological,Chronic facial redness,0,-0.2,-0.3,-0.2,0,0.3,-0.3,0.2
+103,Acne,dermatological,Skin condition with pimples,0,-0.2,-0.4,-0.2,-0.2,0.4,-0.5,0.2
+104,Vitiligo,dermatological,Loss of skin pigmentation,0,0,0,0,0,0.3,-0.1,0.3
+105,Alopecia,dermatological,Hair loss condition,0,0,0,-0.1,0,0.3,-0.1,0.4
+106,Hypoglycemia,metabolic,Low blood sugar,0.1,0,0,-0.1,0.2,0.3,0.1,0.3
+107,Cushings Syndrome,metabolic,Excess cortisol disorder,-0.3,-0.3,-0.4,-0.5,-0.3,0.5,-0.5,0.3
+108,Addisons Disease,metabolic,Adrenal insufficiency,0.1,0.1,0,0.2,0.1,0.2,-0.1,0.3
+109,PCOS,metabolic,Polycystic ovary syndrome,-0.2,-0.2,-0.3,-0.2,-0.4,0.6,-0.6,0.3
+110,Gestational Diabetes,metabolic,Diabetes during pregnancy,0,-0.2,-0.3,-0.2,-0.4,0.7,-0.8,0.4
+111,Menopause,hormonal,End of menstruation period,0,-0.1,-0.2,-0.2,-0.1,0.4,-0.3,0.3
+112,Endometriosis,hormonal,Uterine tissue growing outside uterus,0,-0.2,-0.3,-0.2,0,0.4,-0.3,0.3
+113,Uterine Fibroids,hormonal,Non-cancerous uterine growths,0,-0.1,-0.2,-0.2,0,0.4,-0.2,0.3
+114,Low Testosterone,hormonal,Insufficient testosterone levels,0,0.1,0,-0.1,0,0.3,-0.1,0.5
+115,Hyperprolactinemia,hormonal,Excess prolactin hormone,0,-0.1,-0.2,-0.2,-0.1,0.3,-0.2,0.3
+116,Zinc Deficiency,nutritional,Insufficient zinc levels,0,0,0,0,0,0.3,-0.1,0.4
+117,Magnesium Deficiency,nutritional,Insufficient magnesium levels,0,0,0,0,0,0.4,-0.1,0.3
+118,Potassium Deficiency,nutritional,Insufficient potassium levels,0,0,0,-0.3,0,0.4,-0.1,0.3
+119,Calcium Deficiency,nutritional,Insufficient calcium levels,0,0.1,0,-0.1,0,0.3,-0.1,0.3
+120,Folate Deficiency,nutritional,Insufficient folate levels,0,0,0,0,0,0.4,-0.1,0.3

@@ -1,0 +1,9 @@
+.sqlite3
+.venv
+.db
+.csv
+venv
+*.zip
+*.joblib
+__pycache__/
+*.pyc

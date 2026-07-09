@@ -1,0 +1,45 @@
+{
+  "model_type": "XGBoost Regressor v2",
+  "version": "3.1.3",
+  "n_features": 47,
+  "training_samples": 1500000,
+  "test_rmse": 0.05266078918797661,
+  "test_mae": 0.041898299008607864,
+  "test_r2": 0.9104452133178711,
+  "hyperparameters": {
+    "objective": "reg:squarederror",
+    "eval_metric": "rmse",
+    "max_depth": "8",
+    "learning_rate": "0.1",
+    "n_estimators": "300",
+    "min_child_weight": "5",
+    "subsample": "0.8",
+    "colsample_bytree": "0.8",
+    "reg_alpha": "0.1",
+    "reg_lambda": "1.0",
+    "random_state": "42",
+    "n_jobs": "-1",
+    "tree_method": "hist",
+    "device": "cuda"
+  },
+  "meal_allocation": {
+    "breakfast": 0.25,
+    "lunch": 0.5,
+    "dinner": 0.25
+  },
+  "activity_multipliers": {
+    "sedentary": 1.2,
+    "lightly_active": 1.375,
+    "moderately_active": 1.55,
+    "very_active": 1.725,
+    "extremely_active": 1.9
+  },
+  "improvements": [
+    "cholesterol_feature",
+    "dietary_goal_feature",
+    "noise_injection",
+    "comorbidity_clusters",
+    "stratified_sampling_10k",
+    "vectorized_batch_prediction"
+  ]
+}
